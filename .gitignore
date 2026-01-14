@@ -1,0 +1,56 @@
+# ============================
+# .NET / Visual Studio
+# ============================
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# ============================
+# Logs
+# ============================
+logs/
+*.log
+
+# ============================
+# Environment files
+# ============================
+.env
+.env.*
+appsettings.Development.json
+appsettings.Production.json
+
+# ============================
+# EF Core
+# ============================
+**/Migrations/*.Designer.cs
+**/Migrations/*.resx
+
+# ============================
+# Docker
+# ============================
+docker-compose.override.yml
+
+# ============================
+# OS files
+# ============================
+.DS_Store
+Thumbs.db
+
+# ============================
+# Test artifacts
+# ============================
+TestResults/
+
+# ============================
+# Coverage
+# ============================
+coverage/
+*.opencover.xml

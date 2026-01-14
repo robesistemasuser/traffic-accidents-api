@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TrafficAccidents.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2eb06fd03fe23bd1db6834e43cd2c2c44576408c")]
 [assembly: System.Reflection.AssemblyProductAttribute("TrafficAccidents.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TrafficAccidents.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

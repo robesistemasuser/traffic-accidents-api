@@ -124,5 +124,5 @@ dotnet test
 
 ## Autor
 
-Prueba técnica desarrollada por **Robesistemas**
+Prueba técnica desarrollada por Roberto Reales Acevedo
 Perfil: Backend Developer (.NET)
