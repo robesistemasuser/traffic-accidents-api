@@ -1,0 +1,15 @@
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Application/bin/Debug/net8.0/TrafficAccidents.Application.deps.json
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Application/bin/Debug/net8.0/TrafficAccidents.Application.dll
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Application/bin/Debug/net8.0/TrafficAccidents.Application.pdb
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Application/bin/Debug/net8.0/TrafficAccidents.Domain.dll
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Application/bin/Debug/net8.0/TrafficAccidents.Domain.pdb
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Application/obj/Debug/net8.0/TrafficAccidents.Application.csproj.AssemblyReference.cache
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Application/obj/Debug/net8.0/TrafficAccidents.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Application/obj/Debug/net8.0/TrafficAccidents.Application.AssemblyInfoInputs.cache
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Application/obj/Debug/net8.0/TrafficAccidents.Application.AssemblyInfo.cs
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Application/obj/Debug/net8.0/TrafficAccidents.Application.csproj.CoreCompileInputs.cache
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Application/obj/Debug/net8.0/TrafficAccidents.Application.csproj.CopyComplete
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Application/obj/Debug/net8.0/TrafficAccidents.Application.dll
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Application/obj/Debug/net8.0/refint/TrafficAccidents.Application.dll
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Application/obj/Debug/net8.0/TrafficAccidents.Application.pdb
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Application/obj/Debug/net8.0/ref/TrafficAccidents.Application.dll

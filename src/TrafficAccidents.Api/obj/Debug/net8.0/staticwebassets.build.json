@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "ck/kmuE7e2d8vM8ILWK2UIeweVBA71ydfWdcX+3AKCI=",
+  "Source": "TrafficAccidents.Api",
+  "BasePath": "_content/TrafficAccidents.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

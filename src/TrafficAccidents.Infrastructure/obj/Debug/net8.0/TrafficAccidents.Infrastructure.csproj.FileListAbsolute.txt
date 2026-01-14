@@ -1,0 +1,17 @@
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Infrastructure/bin/Debug/net8.0/TrafficAccidents.Infrastructure.deps.json
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Infrastructure/bin/Debug/net8.0/TrafficAccidents.Infrastructure.dll
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Infrastructure/bin/Debug/net8.0/TrafficAccidents.Infrastructure.pdb
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Infrastructure/bin/Debug/net8.0/TrafficAccidents.Application.dll
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Infrastructure/bin/Debug/net8.0/TrafficAccidents.Domain.dll
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Infrastructure/bin/Debug/net8.0/TrafficAccidents.Application.pdb
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Infrastructure/bin/Debug/net8.0/TrafficAccidents.Domain.pdb
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Infrastructure/obj/Debug/net8.0/TrafficAccidents.Infrastructure.csproj.AssemblyReference.cache
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Infrastructure/obj/Debug/net8.0/TrafficAccidents.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Infrastructure/obj/Debug/net8.0/TrafficAccidents.Infrastructure.AssemblyInfoInputs.cache
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Infrastructure/obj/Debug/net8.0/TrafficAccidents.Infrastructure.AssemblyInfo.cs
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Infrastructure/obj/Debug/net8.0/TrafficAccidents.Infrastructure.csproj.CoreCompileInputs.cache
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Infrastructure/obj/Debug/net8.0/TrafficAccidents.Infrastructure.csproj.CopyComplete
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Infrastructure/obj/Debug/net8.0/TrafficAccidents.Infrastructure.dll
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Infrastructure/obj/Debug/net8.0/refint/TrafficAccidents.Infrastructure.dll
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Infrastructure/obj/Debug/net8.0/TrafficAccidents.Infrastructure.pdb
+/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Infrastructure/obj/Debug/net8.0/ref/TrafficAccidents.Infrastructure.dll

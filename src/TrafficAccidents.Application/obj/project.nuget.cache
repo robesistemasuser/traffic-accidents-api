@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "jS0VzET8CKZ++xnCfSxYy2PdMqczSgwk1IzIk0AOv3Iyg5UhR9gd4B/H2fGOJh2VP2EmlwpwsnLxcnvqP6A5Ng==",
+  "success": true,
+  "projectFilePath": "/home/robesistemas/Proyect/proyecto/src/TrafficAccidents.Application/TrafficAccidents.Application.csproj",
+  "expectedPackageFiles": [
+    "/home/robesistemas/.nuget/packages/fluentvalidation/11.9.2/fluentvalidation.11.9.2.nupkg.sha512",
+    "/home/robesistemas/.nuget/packages/fluentvalidation.dependencyinjectionextensions/11.9.2/fluentvalidation.dependencyinjectionextensions.11.9.2.nupkg.sha512",
+    "/home/robesistemas/.nuget/packages/mediatr/12.2.0/mediatr.12.2.0.nupkg.sha512",
+    "/home/robesistemas/.nuget/packages/mediatr.contracts/2.0.1/mediatr.contracts.2.0.1.nupkg.sha512",
+    "/home/robesistemas/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
